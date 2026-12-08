@@ -1,17 +1,21 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import path from 'path';
+import path from 'node:path';
 
-// https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react()],
-  resolve: {
-    alias: {
-      '@': path.resolve(__dirname, './src'),
+  plugins: [
+    react(),
+    {
+      name: 'sanjeevani-local-api',
+      async configureServer(server) {
+        const { createApi } = await import('./server/api.mjs');
+        const { databaseOptions, openDatabase } = await import('./server/database.mjs');
+        const database = openDatabase(databaseOptions(server.config.root));
+        server.middlewares.use(createApi(database, { demoLogin: !process.env.PILOT_PASSWORD }));
+        server.httpServer?.once('close', () => void database.then((connection) => connection.close()));
+      },
     },
-  },
-  server: {
-    port: 3000,
-    open: true,
-  },
+  ],
+  resolve: { alias: { '@': path.resolve(__dirname, './src') } },
+  server: { port: 3000 },
 });

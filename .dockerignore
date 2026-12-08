@@ -1,0 +1,8 @@
+.git
+node_modules
+dist
+.pilot-data
+.env
+.env.*
+prototype
+sanjeevani_grid_emergency_triage_prototype.tsx
