@@ -17,3 +17,4 @@ export interface TriageResult {
   colorClass: string;
   badgeClass: string;
 }
+

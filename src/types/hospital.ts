@@ -21,3 +21,4 @@ export interface HospitalInventory {
 }
 
 export type ReferralStatus = 'IDLE' | 'BROADCASTING' | 'LOCKED';
+

@@ -62,3 +62,4 @@ export const ResourceInventory: React.FC<ResourceInventoryProps> = ({
     </div>
   );
 };
+

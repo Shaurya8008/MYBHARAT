@@ -135,3 +135,4 @@ export const PhcTriageColumn: React.FC<PhcTriageColumnProps> = ({
     </section>
   );
 };
+

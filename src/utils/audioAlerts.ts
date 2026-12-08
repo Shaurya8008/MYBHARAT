@@ -79,3 +79,4 @@ class SoundSynthesizer {
 export const soundSynthesizer = new SoundSynthesizer();
 export const playMedicalAlertSound = (type: 'hooter' | 'sync' | 'lock', muted = false) =>
   soundSynthesizer.play(type, muted);
+

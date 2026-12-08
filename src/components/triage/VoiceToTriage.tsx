@@ -66,3 +66,4 @@ export const VoiceToTriage: React.FC<VoiceToTriageProps> = ({
     </div>
   );
 };
+

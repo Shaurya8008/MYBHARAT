@@ -53,3 +53,4 @@ export const ProtocolChecklist: React.FC<ProtocolChecklistProps> = ({
     </div>
   );
 };
+

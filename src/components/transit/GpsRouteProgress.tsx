@@ -119,3 +119,4 @@ export const GpsRouteProgress: React.FC<GpsRouteProgressProps> = ({
     </div>
   );
 };
+

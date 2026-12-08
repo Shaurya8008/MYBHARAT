@@ -137,3 +137,4 @@ export const VitalsSliders: React.FC<VitalsSlidersProps> = ({
     </div>
   );
 };
+

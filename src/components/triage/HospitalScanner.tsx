@@ -131,3 +131,4 @@ export const HospitalScanner: React.FC<HospitalScannerProps> = ({
     </div>
   );
 };
+

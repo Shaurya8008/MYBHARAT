@@ -104,3 +104,4 @@ export const ParamedicLogger: React.FC<ParamedicLoggerProps> = ({
     </form>
   );
 };
+

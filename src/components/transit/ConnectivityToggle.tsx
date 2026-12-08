@@ -65,3 +65,4 @@ export const ConnectivityToggle: React.FC<ConnectivityToggleProps> = ({
     </div>
   );
 };
+

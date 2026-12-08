@@ -46,3 +46,4 @@ export const ViewportSwitcher: React.FC<ViewportSwitcherProps> = ({
     </div>
   );
 };
+

@@ -58,3 +58,4 @@ export function calculateTriageSeverity(vitals: Vitals): TriageResult {
     badgeClass: 'bg-emerald-600 text-white',
   };
 }
+

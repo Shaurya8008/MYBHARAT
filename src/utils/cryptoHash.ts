@@ -6,3 +6,4 @@ export function generatePacketHash(): string {
   const p2 = Math.floor(1000 + Math.random() * 9000).toString(16).toUpperCase();
   return `0x${p1}...${p2}`;
 }
+

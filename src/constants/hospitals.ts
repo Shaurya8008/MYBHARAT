@@ -38,3 +38,4 @@ export const NEARBY_HOSPITALS: Hospital[] = [
     badge: 'Secondary Auto-Failover Route',
   },
 ];
+

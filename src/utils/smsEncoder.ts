@@ -15,3 +15,4 @@ export function generateSmsPayload(
   const shortCase = presetKey.toUpperCase().slice(0, 5);
   return `SJV#${triageLevel}#${shortAbha}#${shortCase}#BP${vitals.sysBP}/${vitals.diaBP}#HR${vitals.pulse}#SP${vitals.spo2}#GCS${vitals.gcs}#HOSP:${hospitalCode}`;
 }
+

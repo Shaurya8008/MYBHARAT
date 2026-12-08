@@ -50,3 +50,4 @@ export const StepNavigator: React.FC<StepNavigatorProps> = ({ activeStep, onStep
     </div>
   );
 };
+

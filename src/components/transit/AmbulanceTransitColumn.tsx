@@ -120,3 +120,4 @@ export const AmbulanceTransitColumn: React.FC<AmbulanceTransitColumnProps> = ({
     </section>
   );
 };
+
